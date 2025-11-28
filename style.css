@@ -1,0 +1,96 @@
+/* GLOBAL */
+body {
+    background: black;
+    color: #00ffcc;
+    font-family: "Courier New", monospace;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+a { color: cyan; }
+
+/* MATRIX BACKGROUND */
+canvas#matrix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+/* TERMINAL BOX ON HOME PAGE */
+.terminal-box {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.terminal-text {
+    color: #0aff0a;
+    font-size: 16px;
+}
+
+.green { color: #00ff88; }
+
+/* TYPING EFFECT NAME */
+.typing {
+    font-size: 45px;
+    margin-top: 20px;
+    letter-spacing: 4px;
+    color: cyan;
+}
+
+/* BUTTON */
+.btn-hack {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: 2px solid cyan;
+    box-shadow: 0 0 15px cyan;
+    text-decoration: none;
+    color: cyan;
+    transition: 0.2s;
+}
+
+.btn-hack:hover {
+    box-shadow: 0 0 30px cyan;
+    background: cyan;
+    color: black;
+}
+
+/* PAGE HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    background: #080808;
+}
+
+/* GLITCH TITLE */
+.glitch {
+    font-size: 30px;
+    color: cyan;
+    animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 2px 2px red; }
+    20% { text-shadow: -2px -2px lime; }
+    40% { text-shadow: 2px -2px blue; }
+    60% { text-shadow: -2px 2px yellow; }
+    100% { text-shadow: 2px 2px red; }
+}
+
+/* CONTENT */
+.content {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+.skills-list li {
+    margin: 10px 0;
+    padding: 10px;
+    background: #111;
+    border-left: 4px solid cyan;
+}
